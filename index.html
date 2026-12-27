@@ -89,6 +89,11 @@
       display: block;
     }
 
+    .art-frame img,
+    .game-frame img {
+      object-fit: contain;
+    }
+
     .brand-title {
       font-family: Georgia, 'Times New Roman', serif;
       font-size: 1.25rem;
@@ -332,7 +337,7 @@
 
     .art-frame {
       width: 100%;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 1 / 1;
       border: 1.5px solid #8c95a0;
       background-color: var(--bg-canvas);
       display: flex;
@@ -536,7 +541,7 @@
     .game-frame {
       width: 100%;
       max-width: 460px;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 1 / 1;
       margin: 0 auto 22px;
       border: 1.5px solid #8c95a0;
       background-color: var(--bg-canvas);
